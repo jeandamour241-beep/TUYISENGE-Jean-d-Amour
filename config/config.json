@@ -1,0 +1,23 @@
+{
+  "development": {
+    "username": "tuyisenge",
+    "password": "StrongPassword123!",
+    "database": "secondProject",
+    "host": "127.0.0.1",
+    "dialect": "mysql"
+  },
+  "test": {
+    "username": "tuyisenge",
+    "password": "StrongPassword123!",
+    "database": "secondProject",
+    "host": "127.0.0.1",
+    "dialect": "mysql"
+  },
+  "production": {
+    "username": "tuyisenge",
+    "password": "StrongPassword123!",
+    "database": "secondProject",
+    "host": "127.0.0.1",
+    "dialect": "mysql"
+  }
+}
